@@ -1,0 +1,1 @@
+Le contenu de ce dossier est à copier dans Winpass500/TestReports afin d'en bénéficier

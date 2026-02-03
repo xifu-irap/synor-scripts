@@ -1,0 +1,438 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+      "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+  <title>Rapport de test du $INSTRUMENT$ ($PROJET$) du $TEST_START_DATE$</title>
+  <meta name="generator" content="Amaya, see http://www.w3.org/Amaya/" />
+</head>
+
+<body style="FONT-FAMILY: Arial,Sans-Serif; FONT-SIZE: 10pt">
+<!-- #[HEADER] -->
+<table border="0" style="WIDTH: 100%">
+  <col />
+  <col />
+  <col />
+  <tbody>
+    <tr>
+      <td valign="middle" style="WIDTH: 25%"><img alt="logo IRAP"
+        src="Images\logo-irap-couleur.png" align="top" style="max-width: 300px; max-height : 150px" /> </td>
+      <td valign="bottom" style="WIDTH: 50%">
+        <center>
+
+        <table border="0"
+        style="TEXT-ALIGN: center; MARGIN-LEFT: auto; MARGIN-RIGHT: auto">
+          <col />
+          <tbody>
+            <tr>
+              <td
+              style="TEXT-ALIGN: center; MARGIN-LEFT: auto; MARGIN-RIGHT: auto;"><span
+                style="FONT-SIZE: 20pt"><strong>RAPPORT DE TEST</strong></span> </td>
+            </tr>
+            <tr>
+              <td
+              style="TEXT-ALIGN: center; MARGIN-LEFT: auto; MARGIN-RIGHT: auto"><span
+                style="FONT-SIZE: 14pt"><strong>$RESULT_NAME$</strong></span> </td>
+            </tr>
+            <tr>
+              <td
+              style="TEXT-ALIGN: center; MARGIN-LEFT: auto; MARGIN-RIGHT: auto"><span
+                style="FONT-SIZE: 14pt"><strong>Edité le $RPT_DATE$</strong></span> </td>
+            </tr>
+            <tr>
+              <td
+              style="TEXT-ALIGN: center; MARGIN-LEFT: auto; MARGIN-RIGHT: auto"><span
+                style="FONT-SIZE: 10pt"><strong></strong></span> </td>
+            </tr>
+          </tbody>
+        </table>
+        </center>
+      </td>
+      <td valign="top"
+      style="WIDTH: 25%; TEXT-ALIGN: left; COLOR: #707070; FONT-SIZE: 8pt; MARGIN-LEFT: auto; MARGIN-RIGHT: 0px">
+        <table border="0" align="right" style="border-spacing : 5px">
+          <col />
+          <col />
+          <tbody>
+            <tr>
+
+              <!-- Bien placer l'image dans le répertoire "images_projet" et nommée "logo-projet.png"-->
+              <td valign="top" style="WIDTH: 60%"><img
+              src="" id="image" align="right" style="max-width: 300px; max-height : 150px" /> </td>
+
+              <!-- Ici le script qui permet de détecter s'il y a un logo du projet dans le répertoire "images_projet"-->
+              <!-- S'il n'y a pas de logo pour le projet, on remet celui de l'IRAP-->
+
+              <script type="text/javascript">
+                var lien_img ;
+                var img = new Image();
+                img.src = "Images\\images_projet\\logo-projet.png";
+                if (img.height == 0){
+                  lien_img = 'Images\\logo-irap-small.png';
+                }
+                else {
+                  lien_img = 'Images\\images_projet\\logo-projet.png';
+                }
+                 ;
+                const image = document.getElementById("image");
+                image.src = lien_img;
+              </script>
+
+              <td style="WIDTH: 40%">IRAP<br />
+                9 avenue du Colonnel Roche<br />
+                BP 44346 <br />
+                31028 Toulouse Cedex 4<br />
+                France<br />
+                Tel:  05 61 55 66 49 </td>
+            </tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<br />
+<!-- #[ENDOFHEADER] -->
+<br />
+<!-- #[FIRSTPAGE] -->
+<center>
+<table border="0" style="WIDTH: 100%">
+  <col />
+  <col />
+  <col />
+  <tbody>
+    <tr>
+      <td style="WIDTH: 45%">
+        <table border="1"
+        style="WIDTH: 100%; border: 2px solid #000000; border-collapse: collapse; FONT-SIZE: 14pt;">
+          <col />
+          <col />
+          <tbody>
+            <tr style="HEIGHT: 40px;">
+              <td
+              style="vertical-align: middle; WIDTH: 50%; TEXT-ALIGN: center; padding: 0px 10px;"><span><strong>Session / Compte</strong></span> </td>
+              <td
+              style="vertical-align: middle; background-color:#c0c0c0; padding: 0px 10px;"><span
+                style="COLOR: #0083c9;"><strong>$LOGIN_ACCOUNT$</strong></span>
+              </td>
+            </tr>
+            <tr style="HEIGHT: 40px;">
+              <td
+              style="vertical-align: middle; WIDTH: 50%; TEXT-ALIGN: center; padding: 0px 10px;"><span><strong>Projet</strong></span> </td>
+              <td
+              style="vertical-align: middle; background-color:#c0c0c0; padding: 0px 10px;"><span
+                style="COLOR: #0083c9;"><strong>$PROJET$</strong></span>
+              </td>
+            </tr>
+            <tr style="HEIGHT: 40px;">
+              <td
+              style="vertical-align: middle; WIDTH: 50%; TEXT-ALIGN: center; padding: 0px 10px;"><span><strong>Instrument</strong></span> </td>
+              <td
+              style="vertical-align: middle; background-color:#c0c0c0; padding: 0px 10px;"><span
+                style="COLOR: #0083c9;"><strong>$INSTRUMENT$</strong></span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </td>
+      <td style="WIDTH: 2%"></td>
+      <td style="WIDTH: 53%">
+        <table border="1"
+        style="WIDTH: 100%; border: 2px solid #000000; border-collapse: collapse; FONT-SIZE: 14pt;">
+          <col />
+          <col />
+          <tbody>
+            <tr style="HEIGHT: 40px;">
+              <td
+              style="vertical-align: middle; WIDTH: 50%; TEXT-ALIGN: center; padding: 0px 10px;"><span><strong>Projet
+                de tests</strong></span> </td>
+              <td
+              style="vertical-align: middle; background-color:#c0c0c0; padding: 0px 10px;"><span><strong>$PROJECT_NAME$</strong></span>
+              </td>
+            </tr>
+            <tr style="HEIGHT: 40px;">
+              <td
+              style="vertical-align: middle; WIDTH: 50%; TEXT-ALIGN: center; padding: 0px 10px;"><span><strong>Programme de tests</strong></span> </td>
+              <td
+              style="vertical-align: middle; background-color:#c0c0c0; padding: 0px 10px;"><span><strong>$PROGRAM_NAME$</strong></span>
+              </td>
+            </tr>
+            <tr style="HEIGHT: 40px;">
+              <td
+              style="vertical-align: middle; WIDTH: 50%; TEXT-ALIGN: center; padding: 0px 10px;"><span><strong>Testeur SYNOR</strong></span> </td>
+              <td
+              style="vertical-align: middle; background-color:#c0c0c0; padding: 0px 10px;"><span><strong>$TESTER_NAME$</strong> $TESTER_SERIAL$</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
+  </tbody>
+</table>
+</center>
+<br />
+<br />
+<br />
+<br />
+
+<center>
+<table border="1" style="WIDTH: 70%; border-spacing: 0px; padding: 0px;">
+  <col />
+  <col />
+  <tbody>
+    <tr>
+      <td colspan="2"
+      style="vertical-align: middle; HEIGHT: 50px; TEXT-ALIGN: center; FONT-SIZE: 20pt; padding: 0px 10px;"><span><strong>Synthèse
+        du test</strong></span> </td>
+    </tr>
+    <tr>
+      <td
+      style="vertical-align: middle; TEXT-ALIGN: center; FONT-SIZE: 28pt; padding: 0px 10px;"><span><strong>$RPT_CONCLUSION$</strong></span>
+      </td>
+      <td>
+        <center>
+
+        <table style="border-collapse: collapse;" border="0">
+          <col />
+          <col />
+          <tbody>
+            <tr>
+              <td
+              style="white-space: nowrap; vertical-align: middle; TEXT-ALIGN: right; padding: 3px 10px;"><span>Résultat global</span> </td>
+              <td
+              style="WIDTH: 200px; white-space: nowrap; vertical-align: middle; TEXT-ALIGN: center;"><span>$RESULT_GLOBAL_PROG$</span>
+              </td>
+            </tr>
+            <tr>
+              <td
+              style="white-space: nowrap; vertical-align: middle; TEXT-ALIGN: right; padding: 3px 10px;"><span>Résultat des tests</span> </td>
+              <td
+              style="WIDTH: 200px; white-space: nowrap; vertical-align: middle; TEXT-ALIGN: center;"><span>$RESULT_GLOBAL_TEST$</span>
+              </td>
+            </tr>
+            <tr>
+              <td
+              style="white-space: nowrap; vertical-align: middle; TEXT-ALIGN: right; padding: 3px 10px;"><span>Temps d'exécution</span> </td>
+              <td
+              style="WIDTH: 200px; white-space: nowrap; vertical-align: middle; TEXT-ALIGN: center;"><span>$RESULT_EXEC_TIME$ s</span>
+              </td>
+            </tr>
+            <tr>
+              <td
+              style="white-space: nowrap; vertical-align: middle; TEXT-ALIGN: right; padding: 3px 10px;"><span>Horodatage de début</span> </td>
+              <td
+              style="WIDTH: 200px; white-space: nowrap; vertical-align: middle; TEXT-ALIGN: center;"><span>$TEST_START$</span>
+              </td>
+            </tr>
+            <tr>
+              <td
+              style="white-space: nowrap; vertical-align: middle; TEXT-ALIGN: right; padding: 3px 10px;"><span>Horodatage de fin</span> </td>
+              <td
+              style="WIDTH: 200px; white-space: nowrap; vertical-align: middle; TEXT-ALIGN: center;"><span>$TEST_FINISH$</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        </center>
+      </td>
+    </tr>
+  </tbody>
+</table>
+</center>
+<br />
+
+<br />
+<br />
+<br />
+<br />
+
+
+<table border="0" style="WIDTH: 100%; FONT-SIZE: 12pt;">
+  <col />
+  <col />
+  <tbody>
+    <tr>
+      <td style="WIDTH: 65%"><strong>Informations / Observations :</strong>
+      </td>
+      <td style="WIDTH: 35%"><strong>Validé / Visé par :</strong> </td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1"
+style="WIDTH: 100%; border: 2px solid #000000; border-collapse: collapse;">
+  <col />
+  <col />
+  <tbody>
+    <tr>
+      <td
+        style="WIDTH: 50%; padding: 5px 10px;"><span>$RESULT_COMMENT$<br />$RPT_OBSERVATION$</span>
+      </td>
+      <td valign="top" style="WIDTH: 15%; border-left: 2px solid #000000; padding: 5px 10px;"><span>Tests réussis : $COUNTER_TEST_PASS$<br />Tests échoués : $COUNTER_TEST_FAIL$<br />Mesures non conformes du test actuel : $RESULT_COUNTER_FAIL$</span>
+      </td>
+      <td valign="top" style="WIDTH: 35%; border-left: 2px solid #000000;"> 
+      </td>
+    </tr>
+  </tbody>
+</table>
+<!-- #[ENDOFFIRSTPAGE] -->
+
+<!-- #[ALLPAGES] -->
+<!-- #[TABLE] -->
+<div style="page-break-before: always;">
+
+<table
+style="WIDTH: 100%; FONT-SIZE: 10pt; border: 2px solid #000000; border-collapse: collapse;">
+  <col />
+  <col />
+  <col />
+  <col />
+  <col />
+  <thead>
+    <tr style="background-color:#00a3e9; border: 2px solid #000000;">
+      <th
+      style="border: 1px solid #000000; white-space: nowrap; TEXT-ALIGN: center; FONT-SIZE: 12pt; padding: 0px 10px;"><span>Ligne</span>
+      </th>
+      <th
+      style="border: 1px solid #000000; white-space: nowrap; TEXT-ALIGN: center; FONT-SIZE: 12pt; padding: 0px 10px;"><span>Horodatage</span>
+      </th>
+      <th
+      style="border: 1px solid #000000; white-space: nowrap; TEXT-ALIGN: center; FONT-SIZE: 12pt; padding: 0px 10px;"><span>Zone
+        LABEL</span> </th>
+      <th
+      style="border: 1px solid #000000; white-space: nowrap; TEXT-ALIGN: center; FONT-SIZE: 12pt; padding: 0px 10px;"><span>Libellé
+        test</span> </th>
+      <th
+      style="border: 1px solid #000000; white-space: nowrap; TEXT-ALIGN: left; FONT-SIZE: 12pt; padding: 0px 10px;"><span>Test
+        / Message</span> </th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- #[ROW=MEASURE] -->
+    <tr style="border: 0px;">
+      <td colspan="5"
+      style="border: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;"> </td>
+    </tr>
+    <tr style="border: 0px;">
+      <td
+      style="border: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;">$MEASURE_POSITION$</td>
+      <td
+      style="border: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;">$MEASURE_TIME$</td>
+      <td
+      style="border: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;">$MEASURE_AREA$</td>
+      <td
+      style="border: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;">$MEASURE_LABEL$</td>
+      <td
+      style="border: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: left; padding: 0px 10px;">$MEASURE_TEST$</td>
+    </tr>
+    <tr style="border: 0px;">
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;"><span> </span></td>
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;"><span> </span></td>
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: left; padding: 0px 10px;">$MEASURE_TEXT$</td>
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;">$MEASURE_POINTA$</td>
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;">$MEASURE_POINTB$</td>
+    </tr>
+    <tr style="border: 0px;">
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;"><span> </span></td>
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;"><span> </span></td>
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: left; padding: 0px 10px;">$MEASURE_RESULT$</td>
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;">$MEASURE_STATUS$</td>
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;">$MEASURE_EVENT$</td>
+    </tr>
+    <tr style="border: 0px;">
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;"><span> </span></td>
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;"><span> </span></td>
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;">$MEASURE_ELEMENT$</td>
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;">$MEASURE_FORMAT$</td>
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;">$MEASURE_VALUE$
+        $MEASURE_UNIT$</td>
+    </tr>
+    <tr style="border: 0px;">
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;"><span> </span></td>
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;"><span> </span></td>
+      <td colspan="3"
+      style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: left; padding: 0px 10px;">$MEASURE_INSTRUCTION$</td>
+    </tr>
+    <!-- #[ENDOFROW] -->
+    <!-- #[ROW=DETAIL] -->
+    <tr style="border: 0px;">
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;"><span> </span></td>
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;"><span> </span></td>
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: left; padding: 0px 50px;">
+         <li style="disc">$DETAIL_TEXT$</li>
+      </td>
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;">$DETAIL_POINTA$</td>
+      <td
+      style="border-right: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;">$DETAIL_POINTB$</td>
+    </tr>
+    <!-- #[ENDOFROW] -->
+    <!-- #[ROW=MESSAGE] -->
+    <tr style="border: 0px;">
+      <td
+      style="border: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;">$MESSAGE_POSITION$</td>
+      <td
+      style="border: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: center; padding: 0px 10px;">$MESSAGE_TIME$</td>
+      <td colspan="3"
+      style="border: 1px solid #000000; vertical-align: middle; white-space: nowrap; TEXT-ALIGN: left; padding: 0px 10px;">$MESSAGE_TEXT$</td>
+    </tr>
+    <!-- #[ENDOFROW] -->
+  </tbody>
+</table>
+</div>
+<!-- #[ENDOFTABLE] -->
+<!-- #[ENDOFALLPAGES] -->
+<!-- #[FOOTER] -->
+<table border="0" style="WIDTH: 100%">
+  <col />
+  <col />
+  <col />
+  <tbody>
+    <tr>
+      <td
+      style="WIDTH: 20%;TEXT-ALIGN: left; COLOR: #000000; FONT-SIZE: 10pt; MARGIN-LEFT: 0px; MARGIN-RIGHT: 0px"></td>
+      <td
+      style="WIDTH: 60%;TEXT-ALIGN: center; COLOR: #000000; FONT-SIZE: 10pt; MARGIN-LEFT: auto; MARGIN-RIGHT: auto">Rapport de tests pour SYNOR-5000P </td>
+      <td
+      style="WIDTH: 20%;TEXT-ALIGN: right; COLOR: #000000; FONT-SIZE: 10pt; MARGIN-LEFT: 0px; MARGIN-RIGHT: 0px"><em>$RPT_PAGES$</em></td>
+    </tr>
+  </tbody>
+</table>
+
+<center>
+
+<table border="0">
+  <col />
+  <tbody>
+    <tr>
+      <td
+      style="TEXT-ALIGN: center; white-space: nowrap; COLOR: #707070; FONT-SIZE: 8pt; MARGIN-LEFT: auto; MARGIN-RIGHT: auto">  Institut de Recherche en Astrophysique et Planétologie, site de TOULOUSE  </td>
+    </tr>
+  </tbody>
+</table>
+</center>
+<!-- #[ENDOFFOOTER] -->
+</body>
+</html>

@@ -1,0 +1,1 @@
+Placez dans ce dossier le logo de votre projet, avec le nom : "logo-projet.png" , afin qu'il soit automatiquement ajouté sur le rapport.
