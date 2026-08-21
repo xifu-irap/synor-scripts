@@ -145,6 +145,6 @@ class SYNOR:
 if __name__ == "__main__":       
     a = SYNOR()
     a.SetAuthor("Yann PAROT")
-    a.AddDescription("Table de correspondance pour l'EGSE COLSPLIT")
+    a.AddDescription("Table de correspondance pour le harnais EGSE 2 XIFU revision B")
     a.LoadSYNORWiringTable()
-    a.WriteCorrespondanceTable('J993*', 9,'J994', 31)
+    a.WriteCorrespondanceTable('P961', 15,'J61*', 15)
